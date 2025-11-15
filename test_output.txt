@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.0.1, pluggy-1.6.0 -- C:\Users\nghia\AppData\Local\pypoetry\Cache\virtualenvs\wh-tech-rPmTeYAY-py3.13\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\nghia\code\wh_tech
+configfile: pyproject.toml
+plugins: anyio-4.11.0, asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 3 items
+
+tests/test_pool_quantile.py::test_query_pool_small_dataset PASSED        [ 33%]
+tests/test_pool_quantile.py::test_query_pool_invalid_percentile PASSED   [ 66%]
+tests/test_pool_quantile.py::test_query_pool_not_found PASSED            [100%]
+
+============================== 3 passed in 0.15s ==============================
